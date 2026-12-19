@@ -306,3 +306,62 @@ h3 { font-size: 1.3rem; line-height: 1.3; }
 .service-card {
     border-top: 3px solid var(--accent);
 }
+
+/* Повышенный контраст и четкость деталей */
+:root {
+    --bg-main: #fffdfa;
+    --bg-alt: #f3eadc;
+    --bg-card: #ffffff;
+    --text-main: #181615;
+    --text-muted: #47413c;
+    --accent: #c95228;
+    --accent-light: #fae3d9;
+    --accent-hover: #a83f1a;
+    --border: #d9cebe;
+    --shadow: 0 12px 28px rgba(24, 22, 21, 0.09);
+}
+
+/* Четкая шапка и акцентные кнопки */
+.site-header {
+    background: rgba(243, 234, 220, 0.96);
+    border-bottom: 1px solid #cfc2af;
+}
+.site-header .logo { color: #181615; font-weight: 600; }
+.site-header li a { color: #181615; font-weight: 500; }
+
+/* Насыщенный бейдж и маркеры */
+.badge {
+    background: #d7ece2;
+    color: #1c543d;
+    border: 1px solid #b5d8c8;
+}
+.issue-dot {
+    background: #246b4e;
+}
+
+/* Выразительные карточки и формы */
+.issues-grid li, .service-card, .post-card, .faq-item, .hero-form-box, .contacts-form-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.lead-form input[type="text"] {
+    border: 1px solid #bfb2a0;
+    background: #fffdfa;
+    color: #181615;
+}
+.lead-form input[type="text"]::placeholder {
+    color: #6e665e;
+}
+
+/* Более заметный перелив фона */
+.hero {
+    background: 
+        radial-gradient(circle at 82% 35%, rgba(235, 165, 115, 0.34) 0%, transparent 50%),
+        radial-gradient(circle at 15% 75%, rgba(168, 212, 190, 0.38) 0%, transparent 48%),
+        var(--bg-main);
+}
+main > section:nth-child(even) {
+    background: linear-gradient(135deg, #f5ecde 0%, #ede0cc 100%);
+}
