@@ -273,3 +273,36 @@ h3 { font-size: 1.3rem; line-height: 1.3; }
 .section-header p { font-size: 1rem; }
 .issues-grid li { font-size: 0.96rem; padding: 18px 20px; }
 .faq-item summary { font-size: 1rem; font-weight: 500; }
+
+/* Жизнерадостная теплая палитра */
+:root {
+    --bg-main: #fffdf9;
+    --bg-alt: #f7f1e6;
+    --bg-card: #ffffff;
+    --text-main: #2a2623;
+    --text-muted: #665e57;
+    --accent: #d96b43;
+    --accent-light: #fbeae2;
+    --accent-hover: #c05832;
+    --border: #ebe2d5;
+    --shadow: 0 12px 32px rgba(217, 107, 67, 0.08);
+}
+
+/* Теплая шапка и мягкие акценты */
+.site-header {
+    background: rgba(247, 241, 230, 0.94);
+    border-bottom: 1px solid var(--border);
+}
+
+.badge {
+    background: #e6f2ec;
+    color: #2f6b53;
+}
+
+.issue-dot {
+    background: #3d8366;
+}
+
+.service-card {
+    border-top: 3px solid var(--accent);
+}
